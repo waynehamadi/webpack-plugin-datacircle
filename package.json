@@ -1,0 +1,51 @@
+{
+  "name": "@datacircle/webpack-plugin",
+  "version": "0.1.0",
+  "description": "Find the best GTM APIs. This webpack plugin gives you our scores and prices of each GTM API as modules. The scores and prices come from our open API. You need no API key.",
+  "keywords": [
+    "webpack-plugin",
+    "webpack",
+    "datacircle",
+    "gtm",
+    "gtm-apis",
+    "api",
+    "api-pricing"
+  ],
+  "homepage": "https://datacircle.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waynehamadi/webpack-plugin-datacircle.git"
+  },
+  "bugs": "https://github.com/waynehamadi/webpack-plugin-datacircle/issues",
+  "license": "MIT",
+  "author": "Datacircle (https://datacircle.dev)",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./client": {
+      "types": "./client.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "client.d.ts",
+    "types.d.ts",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/plugin.test.js",
+    "test:live": "DATACIRCLE_LIVE=1 node --test test/live.test.js"
+  },
+  "peerDependencies": {
+    "webpack": "^5.61.0"
+  },
+  "engines": {
+    "node": ">=18.0"
+  }
+}
